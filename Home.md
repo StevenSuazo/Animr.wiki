@@ -1,1 +1,1 @@
-Welcome to the Animr wiki!
+Welcome to the **Animr** wiki!
