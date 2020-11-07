@@ -1,3 +1,5 @@
+
+***
 ### **Users**
 
 |Column Name|Data Type|Details
@@ -16,10 +18,10 @@
 |Column Name|Data Type|Details
 |---|---|---|
 |id|integer|not null, primary key|
-|username|string|not null, unique, indexed|
-|email|string|not null, unique, indexed|
-|password_digest|string|not null|
-|session_token|string|not null, unique, indexed|
+|title|string|not null|
+|description|text|not null|
+|user_id|integer|not null, indexed, foreign key|
+|album_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -28,10 +30,9 @@
 |Column Name|Data Type|Details
 |---|---|---|
 |id|integer|not null, primary key|
-|username|string|not null, unique, indexed|
-|email|string|not null, unique, indexed|
-|password_digest|string|not null|
-|session_token|string|not null, unique, indexed|
+|name|string|not null|
+|description|text|not null|
+|user_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -40,10 +41,8 @@
 |Column Name|Data Type|Details
 |---|---|---|
 |id|integer|not null, primary key|
-|username|string|not null, unique, indexed|
-|email|string|not null, unique, indexed|
-|password_digest|string|not null|
-|session_token|string|not null, unique, indexed|
+|body|text|not null|
+|author_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -52,9 +51,6 @@
 |Column Name|Data Type|Details
 |---|---|---|
 |id|integer|not null, primary key|
-|username|string|not null, unique, indexed|
-|email|string|not null, unique, indexed|
-|password_digest|string|not null|
-|session_token|string|not null, unique, indexed|
+|name|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
