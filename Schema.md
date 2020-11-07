@@ -16,6 +16,7 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
+
 ### **Photos**
 
 |Column Name|Data Type|Details
@@ -33,6 +34,7 @@
 * album_id foreign key references albums
 * index on album_id
 
+
 ### **Albums**
 
 |Column Name|Data Type|Details
@@ -47,6 +49,7 @@
 * user_id foreign key references users
 * index on user_id
 
+
 ### **Comments**
 
 |Column Name|Data Type|Details
@@ -59,6 +62,7 @@
 
 * author_id foreign key references user
 * index on author_id
+
 
 ### **Tags**
 
@@ -86,6 +90,7 @@
 * index on tag_id
 * photo_id foreign key references photos
 * index on photo_id
+
 
 ### **Photo Album Join**
 
