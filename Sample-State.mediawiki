@@ -1,5 +1,5 @@
 {
-  **entities**: {
+  entities: {
     users: {
       1: {
         id: 1,
@@ -121,13 +121,13 @@
     }
   },
 
-  **ui**: {
+  ui: {
     loading: true/false
   },
 
-  **errors**: {
+  errors: {
     login: ["Incorrect username and/or password. Please try again"]
   },
   
-  **session**: { currentUserId: 3 }
+  session: { currentUserId: 3 }
 }
