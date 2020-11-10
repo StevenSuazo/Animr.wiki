@@ -1,6 +1,6 @@
 {
   **entities**: {
-    _users_: {
+    users: {
       1: {
         id: 1,
         username: "PirateKing",
@@ -18,7 +18,7 @@
      }
     },
 
-    _photos_: {
+    photos: {
       1: {
         id: 1,
         user_id: 1,
@@ -45,7 +45,7 @@
       }
     },
 
-    _albums_: {
+    albums: {
       1: {
         id: 1,
         user_id: 1,
@@ -66,7 +66,7 @@
       }
     },
     
-    _comments_: {
+    comments: {
       1: {
         id: 1,
         author_id: 1,
@@ -79,7 +79,7 @@
       }
     },
 
-    _tags_: {
+    tags: {
       1: {
         id: 1,
         name: "Landscape",
@@ -98,7 +98,7 @@
       }
     },
 
-    _tags join_: {
+    tags join: {
       1: {
         tag_id: 4,
         photo_id: 2
@@ -109,7 +109,7 @@
       }
     },
 
-    _Photos Albums_: {
+    Photos Albums: {
       1: {
         album_id: 1,
         photo_id: 3
@@ -126,7 +126,7 @@
   },
 
   **errors**: {
-    login: ["Incorrect username and/or password. Please try again"],
+    login: ["Incorrect username and/or password. Please try again"]
   },
   
   **session**: { currentUserId: 3 }
