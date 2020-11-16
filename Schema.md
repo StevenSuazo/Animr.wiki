@@ -24,9 +24,7 @@
 |id|integer|not null, primary key|
 |title|string|not null|
 |description|text|not null|
-|photo_url|text|not null|
 |user_id|integer|not null, indexed, foreign key|
-|album_id|integer|not null, indexed, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
