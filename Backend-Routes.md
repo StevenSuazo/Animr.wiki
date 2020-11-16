@@ -50,3 +50,17 @@
 |---|---|
 |POST /api/photos/photo_id/tags|Creates a tag under the photo with the matching index|
 |DELETE /api/tags/:id|Deletes a tag under the photo with the matching index|
+
+## **Tags Join**
+
+|Routes|Details
+|---|---|
+|POST /api/photos/tag_id|Creates a joins tag under the photo with the matching index|
+|DELETE /api/tags/:id|Deletes a tag under the photo with the matching index|
+
+## **Photo Album Join**
+
+|Routes|Details
+|---|---|
+|POST /api/albums|Creates a new photo album|
+|DELETE /api/albums/:id|Deletes the photo album with the matching index|
