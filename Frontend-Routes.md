@@ -1,7 +1,9 @@
 
 ## Splash Page
   * /
+    - Header with search bar 
     - Splash 
+    - Navigation bar on bottom
 
 ## Session
   * _/login_
