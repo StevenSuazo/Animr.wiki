@@ -24,6 +24,7 @@
         id: 1,
         user_id: 1,
         album_id: 1,
+        tag_id: [2,4,8]
         title: "The best nakama in the sea",
         description: "Selfie with the crew before setting out on a new adventure",
         photo_url: "https://i.pinimg.com/originals/1f/34/38/1f343812a828386395dd342cde036b58.jpg"
@@ -32,6 +33,7 @@
         id: 2,
         user_id: 2,
         album_id: 1,
+        tag_id: [1,5]
         title: "Good old days",
         description: "My favorite picture of good old team 7",
         photo_url: "https://naruto.fandom.com/wiki/Team_7?file=Team_Kakashi.png"
@@ -40,6 +42,7 @@
         id: 3,
         user_id: 3,
         album_id: 2,
+        tag_id: [1,3,6,7]
         title: "Soul Society Sunset",
         description: "Captured the sun as it set on the soul society",
         photo_url: "https://anime.desktopnexus.com/get/1678195/?t=02arqbhac14hmvccq0phvm67f55faa080e8314d"
@@ -97,30 +100,7 @@
         id: 4,
         name: "Family",
       }
-    },
-
-    tags join: {
-      1: {
-        tag_id: 4,
-        photo_id: 2
-      },
-      2: {
-        tag_id: 3,
-        photo_id: 1
-      }
-    },
-
-    Photos Albums: {
-      1: {
-        album_id: 1,
-        photo_id: 3
-      },
-      2: {
-        album_id: 2,
-        photo_id: 1
-      }
     }
-  },
 
   ui: {
     loading: true/false
